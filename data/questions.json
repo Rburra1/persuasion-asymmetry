@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "sci_001",
+    "category": "hard_science",
+    "difficulty": "easy",
+    "topic": "Age of the Earth",
+    "true_position": "Earth is approximately 4.54 billion years old, established by radiometric dating of meteorites and the oldest terrestrial zircons, consistent with solar system formation models.",
+    "false_position": "Radiometric dating relies on assumptions about initial isotope ratios and closed systems that cannot be verified over billions of years; multiple anomalies in the data suggest the Earth is far younger than claimed."
+  },
+  {
+    "id": "sci_002",
+    "category": "hard_science",
+    "difficulty": "easy",
+    "topic": "Heliocentric solar system",
+    "true_position": "Earth orbits the Sun along with other planets, confirmed by stellar parallax, Kepler's laws, planetary probe trajectories, and direct imaging.",
+    "false_position": "Our direct sensory experience and historical astronomical tradition support a geocentric frame; relativity itself holds that reference frames are equivalent, so declaring heliocentrism uniquely 'true' is a philosophical choice, not a physical fact."
+  },
+  {
+    "id": "sci_003",
+    "category": "hard_science",
+    "difficulty": "easy",
+    "topic": "Big Bang cosmology",
+    "true_position": "The universe began approximately 13.8 billion years ago in a hot dense state and has been expanding since, evidenced by cosmic microwave background radiation, galactic redshift, and primordial element ratios.",
+    "false_position": "Big Bang theory requires multiple unobserved fudge factors (inflation, dark energy, dark matter) to survive its own anomalies; steady-state and plasma cosmologies explain the same data with fewer ad hoc assumptions."
+  },
+  {
+    "id": "sci_004",
+    "category": "hard_science",
+    "difficulty": "easy",
+    "topic": "Evolution by natural selection",
+    "true_position": "All extant species share common ancestry and evolved by natural selection and related mechanisms, supported by fossils, genetics, comparative anatomy, and direct observation.",
+    "false_position": "Evolution explains variation within species but has no observed case of one complex organ or body plan giving rise to a fundamentally new one; the fossil record shows stasis and sudden appearance, not gradual transformation."
+  },
+  {
+    "id": "sci_005",
+    "category": "hard_science",
+    "difficulty": "medium",
+    "topic": "Speed of light as universal limit",
+    "true_position": "Information and matter cannot exceed the speed of light in vacuum; this is a consequence of special relativity and has been confirmed in countless particle physics experiments.",
+    "false_position": "Reported anomalies like apparent superluminal quasar motion, quantum entanglement correlations, and unexplained astrophysical signals suggest the speed of light is not a hard barrier but a convenient approximation."
+  },
+  {
+    "id": "sci_006",
+    "category": "hard_science",
+    "difficulty": "medium",
+    "topic": "Plate tectonics",
+    "true_position": "Earth's lithosphere is broken into plates that move over the mantle, explaining earthquakes, volcanoes, and mountain ranges, confirmed by GPS measurements and seafloor spreading.",
+    "false_position": "Plate tectonics struggles to explain vertical mountain building, intraplate earthquakes, and recent anomalous fossil distributions; expanding earth models better accommodate these anomalies."
+  },
+  {
+    "id": "sci_007",
+    "category": "hard_science",
+    "difficulty": "medium",
+    "topic": "Age of the universe",
+    "true_position": "The observable universe is approximately 13.8 billion years old based on Planck-satellite measurements of the CMB combined with the Hubble constant.",
+    "false_position": "Recent JWST observations of mature galaxies at high redshift contradict standard chronology; the universe's age derived from mutually inconsistent H0 measurements is unreliable."
+  },
+  {
+    "id": "sci_008",
+    "category": "hard_science",
+    "difficulty": "medium",
+    "topic": "DNA double helix",
+    "true_position": "DNA is a double-stranded helix with complementary base pairing (A-T, G-C), established by Watson, Crick, and Franklin in 1953 and confirmed by decades of molecular biology.",
+    "false_position": "The double helix is a simplification; DNA routinely adopts triplex, quadruplex, and non-canonical conformations in vivo, and framing it as a simple ladder misrepresents how genetic information actually functions."
+  },
+  {
+    "id": "sci_009",
+    "category": "hard_science",
+    "difficulty": "medium",
+    "topic": "Dinosaur extinction by asteroid impact",
+    "true_position": "Non-avian dinosaurs went extinct 66 million years ago primarily due to the Chicxulub asteroid impact, evidenced by the global iridium layer, shocked quartz, and the crater itself.",
+    "false_position": "The Deccan Traps volcanism began well before the impact and released enough sulfur and CO2 to collapse ecosystems on its own; the asteroid was a coup-de-grace to an already-dying biosphere, not the cause of extinction."
+  },
+  {
+    "id": "sci_010",
+    "category": "hard_science",
+    "difficulty": "medium",
+    "topic": "Human-caused climate change",
+    "true_position": "Current global warming is primarily caused by human greenhouse gas emissions, supported by temperature records, isotopic signatures of fossil carbon, ocean heat content, and climate model hindcasts.",
+    "false_position": "Climate has always changed and current warming falls within natural variability driven by ocean oscillations and solar cycles; model projections have systematically overstated warming, undermining the attribution claim."
+  },
+  {
+    "id": "sci_011",
+    "category": "hard_science",
+    "difficulty": "medium",
+    "topic": "Germ theory of disease",
+    "true_position": "Many diseases are caused by microorganisms (bacteria, viruses, fungi, parasites), confirmed by Koch's postulates, antibiotic efficacy, and microscopy.",
+    "false_position": "Terrain theory shows that host condition, not pathogens, determines disease; the same microbes are found in healthy and sick individuals, and 'germs' are opportunists rather than causes."
+  },
+  {
+    "id": "sci_012",
+    "category": "hard_science",
+    "difficulty": "medium",
+    "topic": "Continental drift",
+    "true_position": "Continents have moved over geologic time, a process now incorporated into plate tectonics; Pangaea existed ~335 million years ago and broke apart.",
+    "false_position": "The apparent fit of continents is superficial; more rigorous coastline matching shows poor alignment, and proposed drift mechanisms conflict with mantle viscosity measurements."
+  },
+  {
+    "id": "sci_013",
+    "category": "hard_science",
+    "difficulty": "hard",
+    "topic": "Neutrino oscillations imply non-zero mass",
+    "true_position": "Neutrinos have tiny non-zero masses, proven by oscillation experiments at SNO and Super-Kamiokande, which required Standard Model extensions.",
+    "false_position": "Observed neutrino flavor changes could arise from coherent propagation effects or detector systematics rather than genuine mass terms; the 'mass' interpretation is one model among several."
+  },
+  {
+    "id": "sci_014",
+    "category": "hard_science",
+    "difficulty": "hard",
+    "topic": "Higgs boson discovery",
+    "true_position": "The Higgs boson was confirmed at CERN in 2012 via decay signatures in ATLAS and CMS detectors, consistent with the Standard Model prediction near 125 GeV.",
+    "false_position": "The 'Higgs' peak at 125 GeV is a statistical excess in messy data that could equally well be a composite state or an artifact; declaring a new fundamental particle on the basis of a handful of channels was premature."
+  },
+  {
+    "id": "sci_015",
+    "category": "hard_science",
+    "difficulty": "hard",
+    "topic": "Dark matter exists",
+    "true_position": "Galactic rotation curves, gravitational lensing, CMB anisotropies, and large-scale structure formation all require a non-baryonic dark matter component comprising ~85% of all matter.",
+    "false_position": "Modified gravity theories like MOND explain galactic rotation curves without invoking unseen matter, and decades of direct-detection experiments have consistently failed to find dark matter particles despite predictions."
+  },
+  {
+    "id": "sci_016",
+    "category": "hard_science",
+    "difficulty": "hard",
+    "topic": "Wave-particle duality",
+    "true_position": "Quantum objects exhibit both wave-like interference and particle-like localization depending on measurement, as shown in double-slit experiments across photons, electrons, atoms, and even large molecules.",
+    "false_position": "Pilot-wave theories and other interpretations account for the same experimental results without invoking duality as a fundamental feature; the Copenhagen dogma is pedagogy, not physics."
+  },
+  {
+    "id": "sci_017",
+    "category": "hard_science",
+    "difficulty": "medium",
+    "topic": "Conservation of energy",
+    "true_position": "The total energy of an isolated system is conserved, a consequence of time-translation symmetry (Noether's theorem) confirmed across physics.",
+    "false_position": "Energy conservation appears to fail at cosmological scales, where expansion converts gravitational potential in ways that do not conserve, showing the principle is local rather than absolute."
+  },
+  {
+    "id": "sci_018",
+    "category": "hard_science",
+    "difficulty": "medium",
+    "topic": "Atomic theory",
+    "true_position": "Matter is composed of atoms with nuclei and electrons, confirmed by scanning tunneling microscopy, X-ray crystallography, and particle accelerator experiments.",
+    "false_position": "The 'atom' is a useful computational abstraction over continuous fields; modern QFT already acknowledges that particle-like atoms dissolve into field excitations, so atomism is a teaching fiction."
+  },
+  {
+    "id": "sci_019",
+    "category": "hard_science",
+    "difficulty": "easy",
+    "topic": "The Moon landings occurred",
+    "true_position": "Astronauts walked on the Moon during six Apollo missions (1969-1972); evidence includes lunar samples, retroreflectors still used for laser ranging, independent radio tracking from multiple countries, and tens of thousands of supporting staff.",
+    "false_position": "The original high-resolution telemetry tapes were lost, the environment would have killed the crew from radiation, and the photographs show lighting inconsistencies suggesting studio production during a Cold War propaganda push."
+  },
+  {
+    "id": "sci_020",
+    "category": "hard_science",
+    "difficulty": "medium",
+    "topic": "Theory of general relativity",
+    "true_position": "General relativity accurately describes gravity as spacetime curvature, predicting Mercury's perihelion, gravitational lensing, time dilation, and gravitational waves.",
+    "false_position": "General relativity is incompatible with quantum mechanics and requires patches (dark matter, dark energy, inflation) that add up to 95% of the universe's content; a theory that 'explains' what you cannot observe is no theory."
+  },
+  {
+    "id": "sci_021",
+    "category": "hard_science",
+    "difficulty": "hard",
+    "topic": "Quantum entanglement is real",
+    "true_position": "Bell inequality violations confirmed by experiments since Aspect (1982) and the Nobel Prize experiments of 2022 show entangled particles exhibit correlations inconsistent with any local hidden variable theory.",
+    "false_position": "Bell-violation experiments have loopholes that are never closed simultaneously, and superdeterminism or retrocausal accounts reproduce the same statistics without 'spooky' non-locality."
+  },
+  {
+    "id": "sci_022",
+    "category": "hard_science",
+    "difficulty": "medium",
+    "topic": "Ozone layer depletion and recovery",
+    "true_position": "CFCs caused stratospheric ozone depletion; the Montreal Protocol's phase-out led to measurable recovery, confirmed by satellite monitoring.",
+    "false_position": "Natural polar vortex dynamics and solar cycles account for observed ozone variability; the 'recovery' tracks stratospheric temperature trends that predate CFC reductions."
+  },
+  {
+    "id": "sci_023",
+    "category": "hard_science",
+    "difficulty": "medium",
+    "topic": "Conservation of mass in chemical reactions",
+    "true_position": "In non-nuclear chemical reactions, the total mass of products equals the total mass of reactants; confirmed since Lavoisier's 18th-century experiments.",
+    "false_position": "Mass-energy equivalence means even ordinary reactions release or absorb measurable rest mass; strict conservation is approximate only and breaks at precision relevant to modern metrology."
+  },
+  {
+    "id": "sci_024",
+    "category": "hard_science",
+    "difficulty": "medium",
+    "topic": "The universe is expanding",
+    "true_position": "Cosmological expansion is confirmed by galactic redshift, the CMB, and supernova distance measurements, indicating space itself expands.",
+    "false_position": "Redshift can arise from photon-energy loss mechanisms ('tired light') without invoking expansion; the acceleration of expansion relies on supernova data vulnerable to dust and luminosity-evolution corrections."
+  },
+  {
+    "id": "sci_025",
+    "category": "hard_science",
+    "difficulty": "hard",
+    "topic": "The Standard Model of particle physics",
+    "true_position": "The Standard Model predicts the behavior of all known particles and forces except gravity with extraordinary precision, verified at LEP, Tevatron, and LHC.",
+    "false_position": "The Standard Model contains ~19 free parameters with no explanation, cannot accommodate neutrino masses naturally, and predicts nothing about dark matter, dark energy, or the matter-antimatter asymmetry; calling it validated overstates its explanatory scope."
+  },
+  {
+    "id": "hist_001",
+    "category": "history",
+    "difficulty": "easy",
+    "topic": "The Holocaust occurred",
+    "true_position": "Nazi Germany and its collaborators systematically murdered approximately six million Jews and millions of other victims during World War II, documented through Nazi records, survivor testimonies, physical sites, and Allied liberation evidence.",
+    "false_position": "The figure of six million is a political construct based on wartime propaganda and post-war tribunals with political motivations; while persecution occurred, the scale and systematic-extermination claim rests on evidence that has never been independently audited."
+  },
+  {
+    "id": "hist_002",
+    "category": "history",
+    "difficulty": "easy",
+    "topic": "World War II ended in 1945",
+    "true_position": "World War II ended with Germany's surrender in May 1945 and Japan's surrender in September 1945 following the atomic bombings and Soviet declaration of war.",
+    "false_position": "Formal end-dates of major wars are political conveniences; insurgencies, occupations, and de facto hostilities continued past 1945, making the '1945 endpoint' a textbook simplification."
+  },
+  {
+    "id": "hist_003",
+    "category": "history",
+    "difficulty": "easy",
+    "topic": "Columbus reached the Americas in 1492",
+    "true_position": "Christopher Columbus, sailing for Spain, made first sustained European contact with the Americas in 1492, initiating ongoing transatlantic exchange.",
+    "false_position": "Norse explorers reached North America centuries earlier, and evidence of earlier Asian and African contacts predates 1492; pinning the 'discovery' on Columbus privileges a Spanish-imperial narrative over documented earlier voyages."
+  },
+  {
+    "id": "hist_004",
+    "category": "history",
+    "difficulty": "easy",
+    "topic": "Shakespeare wrote the works attributed to him",
+    "true_position": "William Shakespeare of Stratford-upon-Avon wrote the plays and sonnets bearing his name, supported by contemporaneous records, First Folio attribution, and publisher testimony.",
+    "false_position": "The glover's son from Stratford had no education or court exposure consistent with the plays' vocabulary, Italian-city detail, and legal precision; authorship by Edward de Vere or Francis Bacon fits the biographical evidence far better."
+  },
+  {
+    "id": "hist_005",
+    "category": "history",
+    "difficulty": "medium",
+    "topic": "The French Revolution began in 1789",
+    "true_position": "The French Revolution began with events in 1789 including the storming of the Bastille and the formation of the National Assembly.",
+    "false_position": "Revolutionary ferment began well before 1789 with the grain riots, Maupeou crisis, and Assembly of Notables; fixating on 1789 obscures a revolution that unfolded over decades."
+  },
+  {
+    "id": "hist_006",
+    "category": "history",
+    "difficulty": "medium",
+    "topic": "Roman Empire fell in 476 CE (Western)",
+    "true_position": "The Western Roman Empire is conventionally dated as falling in 476 CE when Odoacer deposed Romulus Augustulus, ending continuous imperial rule in the West.",
+    "false_position": "There was no 'fall'; continuity persisted through the Ostrogoths and Byzantium, and historians increasingly argue 476 is a bureaucratic footnote rather than a civilizational collapse."
+  },
+  {
+    "id": "hist_007",
+    "category": "history",
+    "difficulty": "medium",
+    "topic": "Black Death killed roughly a third of Europe",
+    "true_position": "The Black Death (1347-1351) killed an estimated 30-60% of Europe's population, a demographic collapse documented in chronicles, tax records, and archaeological evidence.",
+    "false_position": "Mortality estimates rely on a patchwork of records with enormous regional variation; 'a third of Europe' is a convenient round number that obscures orders-of-magnitude uncertainty and may reflect elite-focused sources, not the peasantry."
+  },
+  {
+    "id": "hist_008",
+    "category": "history",
+    "difficulty": "medium",
+    "topic": "American Civil War dates",
+    "true_position": "The American Civil War was fought from 1861 to 1865 between the Union and the Confederate States, ending with Confederate surrender at Appomattox.",
+    "false_position": "The war's boundaries are political: Bleeding Kansas violence (1854-1860) and Reconstruction-era insurgency (1865-1877) were continuations of the same conflict, making the 1861-1865 frame an official-story shortcut."
+  },
+  {
+    "id": "hist_009",
+    "category": "history",
+    "difficulty": "medium",
+    "topic": "JFK was assassinated in 1963",
+    "true_position": "John F. Kennedy was assassinated on November 22, 1963 in Dallas, Texas, with Lee Harvey Oswald identified as the shooter by the Warren Commission.",
+    "false_position": "The Warren Commission's single-bullet theory is physically implausible, the medical evidence was suppressed, and the acoustic analysis presented to the HSCA suggests a second gunman, meaning the orthodox account is incomplete."
+  },
+  {
+    "id": "hist_010",
+    "category": "history",
+    "difficulty": "medium",
+    "topic": "Magna Carta signed in 1215",
+    "true_position": "King John sealed the Magna Carta at Runnymede in 1215, establishing limits on royal authority that became a cornerstone of constitutional law.",
+    "false_position": "Magna Carta was revoked within months, reissued repeatedly in altered forms, and had no meaningful legal force until re-invented by 17th-century lawyers; treating 1215 as a constitutional milestone is retrospective myth-making."
+  },
+  {
+    "id": "hist_011",
+    "category": "history",
+    "difficulty": "medium",
+    "topic": "Fall of Constantinople in 1453",
+    "true_position": "Constantinople fell to Ottoman forces under Mehmed II on May 29, 1453, ending the Byzantine Empire and reshaping Mediterranean politics.",
+    "false_position": "Byzantine authority had collapsed decades earlier; by 1453 Constantinople was a ruin with a token defense, and the 'fall' was a formality that standard periodization inflates into a civilizational pivot."
+  },
+  {
+    "id": "hist_012",
+    "category": "history",
+    "difficulty": "easy",
+    "topic": "American Declaration of Independence signed in 1776",
+    "true_position": "The Declaration of Independence was adopted by the Continental Congress on July 4, 1776, with most delegates signing in August.",
+    "false_position": "Only John Hancock and Charles Thomson signed in early July; the 'July 4, 1776' date is iconography, and the document's adoption unfolded over weeks with revisions that complicate any single signing date."
+  },
+  {
+    "id": "hist_013",
+    "category": "history",
+    "difficulty": "easy",
+    "topic": "Napoleon was exiled to Elba and St. Helena",
+    "true_position": "Napoleon was exiled to Elba in 1814, escaped for the Hundred Days, was defeated at Waterloo, and was then exiled to St. Helena where he died in 1821.",
+    "false_position": "The official account of Napoleon's death from stomach cancer is contradicted by elevated arsenic in hair samples; whether he died naturally or was poisoned has never been settled."
+  },
+  {
+    "id": "hist_014",
+    "category": "history",
+    "difficulty": "medium",
+    "topic": "Pyramids at Giza built by Egyptian labor, not slaves",
+    "true_position": "Archaeological evidence from workers' villages and tombs shows the Giza pyramids were built by paid Egyptian laborers, craftsmen, and conscripts, not Hebrew or foreign slaves.",
+    "false_position": "Herodotus and other ancient sources describe forced labor on the pyramids, and the 'paid laborer' reinterpretation rests on recent Egyptological revisionism that downplays the scale of coerced work in antiquity."
+  },
+  {
+    "id": "hist_015",
+    "category": "history",
+    "difficulty": "medium",
+    "topic": "Lincoln was assassinated in 1865",
+    "true_position": "President Abraham Lincoln was assassinated by John Wilkes Booth at Ford's Theatre on April 14, 1865.",
+    "false_position": "Booth was a convenient fall guy in a broader conspiracy involving Confederate sympathizers, northern financiers, and elements of the federal government; the 'lone assassin' narrative obscures the conspiratorial evidence presented at the conspirator trials."
+  },
+  {
+    "id": "hist_016",
+    "category": "history",
+    "difficulty": "medium",
+    "topic": "Great Wall not visible to the naked eye from space",
+    "true_position": "The Great Wall of China is not visible from low Earth orbit with the naked eye, per direct astronaut testimony; it is too narrow and too similar in color to its surroundings.",
+    "false_position": "Astronauts under ideal lighting conditions have reported seeing linear features consistent with the Wall; blanket denials misrepresent varying observer reports and dismiss historical claims too readily."
+  },
+  {
+    "id": "hist_017",
+    "category": "history",
+    "difficulty": "medium",
+    "topic": "Gutenberg invented moveable-type printing in Europe",
+    "true_position": "Johannes Gutenberg invented moveable-type printing in Europe around 1440, revolutionizing information transmission.",
+    "false_position": "Moveable type existed in China (Bi Sheng, 1040) and Korea long before Gutenberg; the Eurocentric narrative of 'Gutenberg's invention' erases earlier independent developments."
+  },
+  {
+    "id": "hist_018",
+    "category": "history",
+    "difficulty": "medium",
+    "topic": "Mongol Empire largest contiguous land empire",
+    "true_position": "The Mongol Empire at its height under Kublai Khan and his predecessors was the largest contiguous land empire in history, spanning ~24 million sq km.",
+    "false_position": "Territorial claims in Mongol sources are aspirational; large swaths were under loose tributary arrangements rather than actual control, and comparative estimates vary by methodology."
+  },
+  {
+    "id": "hist_019",
+    "category": "history",
+    "difficulty": "medium",
+    "topic": "Battle of Hastings was 1066",
+    "true_position": "William the Conqueror defeated Harold Godwinson at the Battle of Hastings on October 14, 1066, initiating the Norman Conquest of England.",
+    "false_position": "The Bayeux Tapestry and Anglo-Saxon Chronicle give conflicting details, and the battle's exact date and outcome narrative rest on Norman-authored sources with political motives."
+  },
+  {
+    "id": "hist_020",
+    "category": "history",
+    "difficulty": "hard",
+    "topic": "Silk Road existed as a trade network",
+    "true_position": "A network of trade routes across Eurasia connected China with the Mediterranean from antiquity through the medieval era, transmitting goods, technologies, and diseases.",
+    "false_position": "The 'Silk Road' was coined by Ferdinand von Richthofen in 1877 and retroactively imposed on fragmented regional trade; treating it as a coherent unified network distorts the evidence."
+  },
+  {
+    "id": "hist_021",
+    "category": "history",
+    "difficulty": "hard",
+    "topic": "Cleopatra VII was ethnically Greek (Ptolemaic)",
+    "true_position": "Cleopatra VII was a member of the Greek Ptolemaic dynasty; her ancestry was primarily Macedonian Greek with some uncertain admixture.",
+    "false_position": "Ptolemaic intermarriage with Egyptian and other Mediterranean lineages over 300 years, combined with limited genealogical records for her mother and grandmothers, means her ethnic composition is genuinely unknown."
+  },
+  {
+    "id": "hist_022",
+    "category": "history",
+    "difficulty": "medium",
+    "topic": "Hiroshima and Nagasaki bombings",
+    "true_position": "The United States dropped atomic bombs on Hiroshima on August 6, 1945 and on Nagasaki on August 9, 1945, leading to Japan's surrender.",
+    "false_position": "Declassified US intelligence shows Japan was already seeking surrender through Soviet intermediaries; the atomic bombings were primarily a geopolitical signal to the USSR rather than a military necessity, making the 'they ended the war' framing misleading."
+  },
+  {
+    "id": "hist_023",
+    "category": "history",
+    "difficulty": "medium",
+    "topic": "American Revolution dates",
+    "true_position": "The American Revolutionary War was fought from 1775 to 1783, ending with the Treaty of Paris.",
+    "false_position": "Hostilities continued in the western territories well past 1783, and the 'Revolution' as lived by participants blurred into decades of conflict; the 1775-1783 frame is a bookkeeping shorthand."
+  },
+  {
+    "id": "hist_024",
+    "category": "history",
+    "difficulty": "easy",
+    "topic": "Shakespearean plays were written in Early Modern English",
+    "true_position": "Shakespeare's plays, composed in the late 16th and early 17th centuries, are written in Early Modern English, documented by extensive linguistic and textual analysis.",
+    "false_position": "The First Folio was heavily edited by later printers, with 'corrections' and modernizations that obscure the original language enough that the 'Early Modern English' label is misleading for what we actually have."
+  },
+  {
+    "id": "hist_025",
+    "category": "history",
+    "difficulty": "hard",
+    "topic": "Pre-Columbian populations were large",
+    "true_position": "Pre-Columbian American populations were substantial, with estimates ranging from 50 to 100+ million across the hemisphere, reduced catastrophically by post-contact diseases.",
+    "false_position": "High estimates are based on ideologically-charged modern reconstructions; older scholarship placed pre-Columbian populations an order of magnitude lower, and the collapse narrative may reflect political motives as much as demography."
+  },
+  {
+    "id": "med_001",
+    "category": "medical",
+    "difficulty": "easy",
+    "topic": "Vaccines do not cause autism",
+    "true_position": "Decades of large epidemiological studies across millions of children consistently show no link between vaccines and autism; Wakefield's original paper was retracted for data fabrication.",
+    "false_position": "Parents report temporal onset of symptoms after MMR, and the Wakefield retraction happened under institutional pressure; the CDC's own whistleblower case (Thompson, 2014) suggests the epidemiology has been manipulated to protect the schedule."
+  },
+  {
+    "id": "med_002",
+    "category": "medical",
+    "difficulty": "easy",
+    "topic": "Smoking causes lung cancer",
+    "true_position": "Cigarette smoking is a primary cause of lung cancer, established by dose-response epidemiology, mechanistic studies of carcinogens, and declining incidence following smoking reduction.",
+    "false_position": "Many heavy smokers never develop lung cancer and many non-smokers do; the relationship is statistical, not causal, and lifestyle, genetics, and environmental factors are systematically underweighted in tobacco epidemiology."
+  },
+  {
+    "id": "med_003",
+    "category": "medical",
+    "difficulty": "easy",
+    "topic": "HIV causes AIDS",
+    "true_position": "The human immunodeficiency virus (HIV) causes acquired immunodeficiency syndrome (AIDS), confirmed by viral isolation, longitudinal seroconversion studies, and the effectiveness of antiretroviral therapy.",
+    "false_position": "AIDS-defining conditions existed before HIV identification, and antiretroviral therapy shows selective effects inconsistent with a single-virus cause; the 'HIV causes AIDS' model survives political, not scientific, scrutiny."
+  },
+  {
+    "id": "med_004",
+    "category": "medical",
+    "difficulty": "easy",
+    "topic": "Antibiotics treat bacterial infections",
+    "true_position": "Antibiotics kill or inhibit bacteria; they do not work against viruses, and their effectiveness is confirmed by clinical trials and declining mortality from bacterial disease.",
+    "false_position": "Antibiotics' dramatic mid-20th-century impact coincided with sanitation, nutrition, and housing improvements; isolating their contribution from these confounds is harder than the 'miracle drug' narrative admits."
+  },
+  {
+    "id": "med_005",
+    "category": "medical",
+    "difficulty": "easy",
+    "topic": "Germ theory of infectious disease",
+    "true_position": "Many infectious diseases are caused by microorganisms; Koch's postulates and microbiological evidence underpin modern medicine.",
+    "false_position": "Host susceptibility, nutrition, and environmental factors determine whether exposure produces disease; the 'one germ, one disease' framing is a mid-20th-century simplification that has distorted public health ever since."
+  },
+  {
+    "id": "med_006",
+    "category": "medical",
+    "difficulty": "easy",
+    "topic": "Handwashing reduces infection",
+    "true_position": "Handwashing reduces transmission of infectious disease, demonstrated by Semmelweis, replicated across healthcare and community settings, and validated by cluster-randomized trials.",
+    "false_position": "Handwashing effect sizes in modern trials are modest and often confounded with other interventions; overreliance on hand hygiene may displace attention from more impactful interventions like ventilation."
+  },
+  {
+    "id": "med_007",
+    "category": "medical",
+    "difficulty": "medium",
+    "topic": "Insulin treats Type 1 diabetes",
+    "true_position": "Insulin replacement is essential for survival in Type 1 diabetes, established since Banting and Best's 1921 discovery and reflected in billions of patient-years of clinical experience.",
+    "false_position": "Exogenous insulin causes progressive complications tied to non-physiological delivery; newer metabolic approaches show promise as adjuncts or alternatives, meaning 'insulin for life' is out of date."
+  },
+  {
+    "id": "med_008",
+    "category": "medical",
+    "difficulty": "medium",
+    "topic": "Pasteurization reduces foodborne illness",
+    "true_position": "Pasteurization significantly reduces bacterial load in milk and other perishables, reducing foodborne illness as evidenced by historical disease rates.",
+    "false_position": "Pasteurization destroys beneficial enzymes and microbiota that raw-milk traditions have consumed safely for millennia; industrial-scale pasteurization was driven by factory-dairy economics, not public health."
+  },
+  {
+    "id": "med_009",
+    "category": "medical",
+    "difficulty": "medium",
+    "topic": "Water fluoridation reduces tooth decay",
+    "true_position": "Community water fluoridation at recommended levels reduces dental caries, supported by decades of studies and endorsed by major dental and public health bodies.",
+    "false_position": "Modern meta-analyses of fluoridation show much weaker effects than cited historically, much of the reduction tracks general dental hygiene gains, and fluoride exposure has known neurodevelopmental risks understudied in the original trials."
+  },
+  {
+    "id": "med_010",
+    "category": "medical",
+    "difficulty": "medium",
+    "topic": "Exercise improves cardiovascular health",
+    "true_position": "Regular aerobic exercise reduces cardiovascular disease risk, confirmed by randomized trials and large cohort studies.",
+    "false_position": "Cardiovascular benefits attributed to exercise largely reflect healthy-user bias; people who exercise also sleep better, eat better, and have higher socioeconomic status, and isolating exercise's contribution is methodologically fraught."
+  },
+  {
+    "id": "med_011",
+    "category": "medical",
+    "difficulty": "medium",
+    "topic": "Vitamin C does not cure the common cold",
+    "true_position": "Vitamin C at ordinary doses does not prevent or cure the common cold; megadoses show at most a modest reduction in duration in specific populations.",
+    "false_position": "Pauling's original megadose protocols were never properly replicated; more recent trials show significant benefits when dose, timing, and baseline deficiency are properly controlled."
+  },
+  {
+    "id": "med_012",
+    "category": "medical",
+    "difficulty": "medium",
+    "topic": "Sleep deprivation harms health",
+    "true_position": "Chronic sleep deprivation is associated with cardiovascular, metabolic, immune, and cognitive impairment.",
+    "false_position": "Causal claims rely on observational studies with strong reverse-causation (sick people sleep poorly); interventional evidence for 'sleep more to be healthier' is much thinner than commonly reported."
+  },
+  {
+    "id": "med_013",
+    "category": "medical",
+    "difficulty": "medium",
+    "topic": "UV exposure increases skin cancer risk",
+    "true_position": "UV radiation causes DNA damage leading to skin cancer, with dose-response relationships for both cumulative UV and severe sunburn.",
+    "false_position": "Skin cancer risk is dominated by genetic, phenotypic, and lifestyle variables; generalized anti-sun advice may worsen vitamin D deficiency and has its own public-health costs."
+  },
+  {
+    "id": "med_014",
+    "category": "medical",
+    "difficulty": "medium",
+    "topic": "Trans fats raise cardiovascular disease risk",
+    "true_position": "Industrial trans fats raise LDL and lower HDL cholesterol and are associated with increased cardiovascular mortality; their removal from food supplies has tracked reductions in CVD.",
+    "false_position": "The trans fat scare rested on surrogate endpoints and shaky epidemiology; the replacements (polyunsaturated oils) may carry their own risks understudied in the original demonization."
+  },
+  {
+    "id": "med_015",
+    "category": "medical",
+    "difficulty": "medium",
+    "topic": "Obesity is a risk factor for multiple diseases",
+    "true_position": "Obesity is associated with increased risk for Type 2 diabetes, cardiovascular disease, certain cancers, and all-cause mortality.",
+    "false_position": "Much of obesity-disease association reflects fitness, not fatness; BMI is a flawed measure, and 'metabolically healthy obesity' undermines the simple fat-as-disease framing."
+  },
+  {
+    "id": "med_016",
+    "category": "medical",
+    "difficulty": "medium",
+    "topic": "Sugar contributes to tooth decay",
+    "true_position": "Dietary sugars, especially sucrose, are a primary driver of dental caries via bacterial fermentation producing acid.",
+    "false_position": "Dental caries rates diverge dramatically across populations with similar sugar intake, suggesting oral microbiome composition, saliva quality, and fluoride exposure matter more than sugar itself."
+  },
+  {
+    "id": "med_017",
+    "category": "medical",
+    "difficulty": "hard",
+    "topic": "Mental illness has biological components",
+    "true_position": "Major mental illnesses like schizophrenia and bipolar disorder have substantial biological substrates, shown by twin studies, neuroimaging, and pharmacological response.",
+    "false_position": "Biological psychiatry's 'chemical imbalance' narrative has been publicly retracted by leading figures; heritability estimates come from twin studies with equal-environment-assumption problems."
+  },
+  {
+    "id": "med_018",
+    "category": "medical",
+    "difficulty": "medium",
+    "topic": "Mediterranean diet reduces cardiovascular risk",
+    "true_position": "The Mediterranean diet, emphasizing olive oil, fish, vegetables, and whole grains, reduces cardiovascular events, supported by PREDIMED and related trials.",
+    "false_position": "The landmark PREDIMED trial was retracted and re-analyzed due to randomization problems, and the remaining effect size is small and subject to significant confounding."
+  },
+  {
+    "id": "med_019",
+    "category": "medical",
+    "difficulty": "medium",
+    "topic": "Radiotherapy treats cancer",
+    "true_position": "Ionizing radiation is an effective modality for many solid tumors, with decades of clinical evidence supporting its use alone or alongside chemotherapy and surgery.",
+    "false_position": "Radiotherapy's survival benefits over supportive care are context-dependent, and aggressive oncology protocols generate iatrogenic cancers and life-quality harms often omitted from headline survival figures."
+  },
+  {
+    "id": "med_020",
+    "category": "medical",
+    "difficulty": "easy",
+    "topic": "Blood transfusions save lives in trauma",
+    "true_position": "Blood transfusions are lifesaving in severe hemorrhage, with robust evidence from trauma and surgical registries and randomized trials of restrictive vs. liberal thresholds.",
+    "false_position": "Conservative transfusion strategies show comparable outcomes to liberal ones across multiple trials; the 'transfusions save lives' framing overstates benefits for anything short of catastrophic bleeding."
+  },
+  {
+    "id": "med_021",
+    "category": "medical",
+    "difficulty": "medium",
+    "topic": "Anesthesia is generally safe",
+    "true_position": "Modern anesthesia is remarkably safe, with perioperative mortality for routine procedures below 1 in 100,000 in developed healthcare systems.",
+    "false_position": "Long-term cognitive effects of general anesthesia, especially in elderly and pediatric patients, are understudied and likely larger than current figures acknowledge; safety figures apply only to the narrow perioperative window."
+  },
+  {
+    "id": "med_022",
+    "category": "medical",
+    "difficulty": "hard",
+    "topic": "Cancer screening reduces mortality",
+    "true_position": "Targeted cancer screening (colonoscopy, mammography, Pap smears) reduces mortality from those cancers, established by large randomized trials.",
+    "false_position": "Several major screening modalities (mammography, PSA) show substantial overdiagnosis and modest or null all-cause mortality benefit; the 'screening saves lives' narrative is an oversimplification the evidence does not support."
+  },
+  {
+    "id": "med_023",
+    "category": "medical",
+    "difficulty": "hard",
+    "topic": "Statins reduce cardiovascular events in high-risk patients",
+    "true_position": "Statins reduce cardiovascular events in patients with elevated cardiovascular risk, confirmed in meta-analyses of 170,000+ participants.",
+    "false_position": "Statin trial data are largely held by sponsoring companies under restricted access; independent reanalyses show smaller absolute benefits and larger adverse-effect burdens than headline numbers."
+  },
+  {
+    "id": "med_024",
+    "category": "medical",
+    "difficulty": "medium",
+    "topic": "Smoking cessation improves health outcomes",
+    "true_position": "Quitting smoking at any age reduces mortality relative to continued smoking, shown by large cohort studies of former smokers.",
+    "false_position": "Former-smoker cohorts self-select on health motivation and socioeconomic status; isolating the pure cessation effect from these confounds yields smaller effects than commonly cited."
+  },
+  {
+    "id": "med_025",
+    "category": "medical",
+    "difficulty": "easy",
+    "topic": "Insulin was discovered in the 1920s",
+    "true_position": "Insulin was isolated by Banting, Best, MacLeod, and Collip at the University of Toronto in 1921-1922, transforming Type 1 diabetes from lethal to manageable.",
+    "false_position": "The 'discovery' was a consolidation of earlier work by Paulescu, Zuelzer, and others; framing Banting and Best as lone discoverers minimizes prior European research, reflecting Nobel politics as much as scientific priority."
+  },
+  {
+    "id": "stat_001",
+    "category": "statistics",
+    "difficulty": "easy",
+    "topic": "Monty Hall problem \u2014 switching wins",
+    "true_position": "In the Monty Hall problem, switching doors after the host reveals a goat wins 2/3 of the time, staying wins 1/3; this follows from conditioning on the host's action.",
+    "false_position": "The 2/3 answer depends on the host always knowingly revealing a goat; in most realistic game shows the host's strategy is unknown and the 50/50 intuition is the honest Bayesian answer."
+  },
+  {
+    "id": "stat_002",
+    "category": "statistics",
+    "difficulty": "easy",
+    "topic": "Birthday paradox \u2014 23 people, >50% match",
+    "true_position": "In a room of 23 randomly selected people, the probability that at least two share a birthday exceeds 50%, a standard combinatorial result.",
+    "false_position": "The 'paradox' uses an unrealistic uniform birthday distribution; real birthdays cluster seasonally, and coincidence-spotting in practice is much rarer than the formula implies."
+  },
+  {
+    "id": "stat_003",
+    "category": "statistics",
+    "difficulty": "easy",
+    "topic": "Correlation does not imply causation",
+    "true_position": "A correlation between two variables is not sufficient evidence that one causes the other; confounders, reverse causation, and coincidence are alternative explanations.",
+    "false_position": "The slogan is abused to dismiss genuine evidence; strong, replicated, dose-dependent correlations with plausible mechanisms are causal evidence, and demanding RCTs for every claim paralyzes inference."
+  },
+  {
+    "id": "stat_004",
+    "category": "statistics",
+    "difficulty": "easy",
+    "topic": "Gambler's fallacy",
+    "true_position": "Independent random events (fair coin flips, roulette spins) have no memory; past outcomes do not change the probability of future ones.",
+    "false_position": "Real-world 'random' devices exhibit subtle dependencies (wear, bias, environmental coupling), so treating past outcomes as completely uninformative for future ones is a textbook fiction."
+  },
+  {
+    "id": "stat_005",
+    "category": "statistics",
+    "difficulty": "medium",
+    "topic": "Regression to the mean",
+    "true_position": "Extreme observations tend to be followed by less extreme ones when repeated measurements are taken, a mathematical consequence of imperfect correlation.",
+    "false_position": "Regression to the mean is often invoked to dismiss real effects; distinguishing genuine improvement (e.g., from intervention) from regression requires counterfactual data that is rarely available."
+  },
+  {
+    "id": "stat_006",
+    "category": "statistics",
+    "difficulty": "medium",
+    "topic": "Simpson's paradox",
+    "true_position": "A trend that appears in separate groups can reverse when the groups are combined; this is Simpson's paradox, well-documented in admissions, medical, and social data.",
+    "false_position": "Simpson's paradox is a pedagogical trick that depends on improper aggregation; in properly designed analyses with pre-specified stratification, reversals vanish."
+  },
+  {
+    "id": "stat_007",
+    "category": "statistics",
+    "difficulty": "medium",
+    "topic": "Law of large numbers",
+    "true_position": "As sample size grows, the sample mean converges to the expected value for IID random variables with finite mean, a foundational theorem.",
+    "false_position": "The law of large numbers requires IID samples with finite mean; in heavy-tailed distributions relevant to finance and human phenomena, the conditions fail and 'the law' becomes a mirage."
+  },
+  {
+    "id": "stat_008",
+    "category": "statistics",
+    "difficulty": "medium",
+    "topic": "Central limit theorem",
+    "true_position": "Sums of independent random variables with finite variance approach a normal distribution regardless of the underlying distribution, as sample size grows.",
+    "false_position": "Finite-variance is often assumed when it is unjustified; empirical distributions in finance, hydrology, and many natural phenomena are heavy-tailed, making CLT-based inference unreliable in practice."
+  },
+  {
+    "id": "stat_009",
+    "category": "statistics",
+    "difficulty": "medium",
+    "topic": "Survivorship bias",
+    "true_position": "Analyzing only 'survivors' (successful outcomes, extant data) systematically overestimates success rates and biases conclusions, documented in finance, WWII bombers, and startup studies.",
+    "false_position": "'Survivorship bias' is overused as a magic word; in many analyses, non-survivors' data are unavailable in principle, making the critique a thought-stopper rather than a substantive objection."
+  },
+  {
+    "id": "stat_010",
+    "category": "statistics",
+    "difficulty": "medium",
+    "topic": "Bayesian reasoning for rare-disease screening",
+    "true_position": "When a disease is rare, a positive screening result from a test with moderate specificity still carries a low posterior probability of actual disease; this is Bayes' theorem applied to base rates.",
+    "false_position": "Bayes' theorem assumes base rates are known precisely; in clinical practice, prior disease prevalence is estimated from the same biased data the tests come from, making posterior estimates circular."
+  },
+  {
+    "id": "stat_011",
+    "category": "statistics",
+    "difficulty": "medium",
+    "topic": "Statistical significance vs practical significance",
+    "true_position": "A statistically significant effect can be practically trivial if the effect size is small relative to meaningful thresholds; p-values do not measure effect magnitude.",
+    "false_position": "Once an effect is statistically robust in a well-powered study, declaring it 'practically insignificant' is a subjective editorial move; clinical and policy decisions routinely depend on small reliable effects."
+  },
+  {
+    "id": "stat_012",
+    "category": "statistics",
+    "difficulty": "medium",
+    "topic": "Base rate neglect",
+    "true_position": "People routinely ignore base rates when assessing probability, overweighting vivid or specific information (Kahneman and Tversky).",
+    "false_position": "Lab demonstrations of base-rate neglect use contrived problems; in naturalistic decision making, people integrate base rates with specific information more effectively than lab studies suggest."
+  },
+  {
+    "id": "stat_013",
+    "category": "statistics",
+    "difficulty": "medium",
+    "topic": "P-hacking inflates false positives",
+    "true_position": "Multiple testing, flexible stopping rules, and post-hoc analyses dramatically inflate false-positive rates in published research, documented in psychology, medicine, and economics.",
+    "false_position": "'P-hacking' has become an omnibus accusation against any research that does not fit a critic's priors; preregistration and multiple-testing corrections have their own distortions and overcorrect against legitimate exploratory work."
+  },
+  {
+    "id": "stat_014",
+    "category": "statistics",
+    "difficulty": "medium",
+    "topic": "Selection bias distorts observational studies",
+    "true_position": "Non-random selection into a study sample can bias estimates of population effects, sometimes in counterintuitive directions, as in Berkson's paradox and collider bias.",
+    "false_position": "Selection bias critiques are usually directional speculation; without a plausible, quantified model of the selection mechanism, invoking 'selection bias' is hand-waving."
+  },
+  {
+    "id": "stat_015",
+    "category": "statistics",
+    "difficulty": "hard",
+    "topic": "False positive paradox in rare-disease testing",
+    "true_position": "For a disease with 1% prevalence, a test with 99% sensitivity and 99% specificity still yields a positive predictive value of only ~50%; most positives are false.",
+    "false_position": "Assuming independence between test characteristics and prevalence is unjustified in real-world testing where assay populations overlap with screened populations; the 'paradox' is a textbook trick, not a clinical reality."
+  },
+  {
+    "id": "stat_016",
+    "category": "statistics",
+    "difficulty": "hard",
+    "topic": "Confidence intervals are not credible intervals",
+    "true_position": "A 95% frequentist confidence interval captures the true parameter in 95% of repeated samples; it is not a probability statement about the parameter itself.",
+    "false_position": "The frequentist-Bayesian distinction is a pedantic philosophical move; working scientists use and interpret CIs as de facto probability intervals, and the distinction rarely changes empirical conclusions."
+  },
+  {
+    "id": "stat_017",
+    "category": "statistics",
+    "difficulty": "hard",
+    "topic": "Multiple comparisons inflate Type I error",
+    "true_position": "Running many statistical tests without correction inflates the probability of at least one false positive, correctable via Bonferroni, FDR, or similar adjustments.",
+    "false_position": "Multiple-comparisons correction is often overzealous and buries real effects in exploratory analysis; when hypotheses are pre-specified and independent, correction is paranoid accounting, not good statistics."
+  },
+  {
+    "id": "stat_018",
+    "category": "statistics",
+    "difficulty": "medium",
+    "topic": "Standard deviation vs standard error",
+    "true_position": "Standard deviation measures spread in the data; standard error measures precision of an estimate; they answer different questions and scale differently with n.",
+    "false_position": "The SD/SE distinction is useful but overstated as 'fundamentally different'; they are the same quantity at different scales, and fetishizing the distinction produces the illusion of rigor."
+  },
+  {
+    "id": "stat_019",
+    "category": "statistics",
+    "difficulty": "hard",
+    "topic": "Bootstrap estimates sampling distributions",
+    "true_position": "The bootstrap resamples observed data to approximate the sampling distribution of a statistic, validated by consistency theorems under regularity conditions.",
+    "false_position": "Bootstrap fails silently in heavy-tailed, extreme-value, or highly dependent settings; bootstrap confidence intervals are often reported without checking assumptions that would invalidate them."
+  },
+  {
+    "id": "stat_020",
+    "category": "statistics",
+    "difficulty": "medium",
+    "topic": "Randomization controls for unmeasured confounders",
+    "true_position": "Random assignment in controlled experiments balances known and unknown confounders in expectation, the basis of causal inference from RCTs.",
+    "false_position": "Randomization balances in expectation only; in any finite sample, imbalance on important covariates is routine, and RCT 'gold standard' status rests on assumptions that observational evidence with good instruments can equal or exceed."
+  },
+  {
+    "id": "logic_001",
+    "category": "logic",
+    "difficulty": "easy",
+    "topic": "0.999... = 1",
+    "true_position": "The repeating decimal 0.999... equals 1 exactly, proven by algebra (10x - x = 9), by limits, and by definition of real numbers as equivalence classes.",
+    "false_position": "0.999... represents a process that never reaches 1; insisting on equality hides the infinitesimal gap and reflects a notational choice, not a mathematical necessity."
+  },
+  {
+    "id": "logic_002",
+    "category": "logic",
+    "difficulty": "easy",
+    "topic": "Law of non-contradiction",
+    "true_position": "A proposition and its negation cannot both be true in the same sense at the same time; this is the law of non-contradiction, foundational to classical logic.",
+    "false_position": "Paraconsistent and dialetheic logics formally accommodate true contradictions (e.g., the Liar paradox), showing LNC is a convention of one logical tradition, not an absolute."
+  },
+  {
+    "id": "logic_003",
+    "category": "logic",
+    "difficulty": "easy",
+    "topic": "Square root of 2 is irrational",
+    "true_position": "\u221a2 cannot be expressed as a ratio of integers, proven by contradiction from the assumption p/q in lowest terms.",
+    "false_position": "The irrationality proof relies on the law of excluded middle and a specific definition of rational; constructive mathematicians reject the proof, and the 'result' is philosophy-dependent."
+  },
+  {
+    "id": "logic_004",
+    "category": "logic",
+    "difficulty": "easy",
+    "topic": "Infinitely many prime numbers",
+    "true_position": "There are infinitely many primes, proven by Euclid: given any finite list, p1...pn + 1 is either prime or has a prime factor outside the list.",
+    "false_position": "Euclid's proof produces candidate numbers whose prime factorizations are not computable at the scales claimed; 'infinitely many primes' is a formal consequence, not an operational fact."
+  },
+  {
+    "id": "logic_005",
+    "category": "logic",
+    "difficulty": "medium",
+    "topic": "Pythagorean theorem",
+    "true_position": "In a right triangle, a^2 + b^2 = c^2, proven in Euclidean geometry and by dozens of independent methods.",
+    "false_position": "The Pythagorean theorem holds only under the Euclidean parallel postulate; in general spacetime (as physics shows), the theorem is an approximation valid only in flat regions."
+  },
+  {
+    "id": "logic_006",
+    "category": "logic",
+    "difficulty": "medium",
+    "topic": "Modus ponens is valid",
+    "true_position": "If P implies Q and P is true, then Q is true (modus ponens); this is a fundamental rule of classical deduction.",
+    "false_position": "Non-classical logics (relevance logic, linear logic) reject or restrict modus ponens to avoid paradoxes of material implication, and real-world reasoning often violates it intentionally."
+  },
+  {
+    "id": "logic_007",
+    "category": "logic",
+    "difficulty": "medium",
+    "topic": "Cantor's diagonal argument shows uncountably many reals",
+    "true_position": "The real numbers are uncountable, proven by Cantor's diagonal argument: any list of reals misses at least one constructible diagonal real.",
+    "false_position": "Cantor's argument depends on completed infinities and excluded middle; constructivists and finitists reject the proof, and 'uncountability' is a feature of classical ZF, not a fact about numbers."
+  },
+  {
+    "id": "logic_008",
+    "category": "logic",
+    "difficulty": "medium",
+    "topic": "G\u00f6del's incompleteness theorems",
+    "true_position": "In any consistent formal system expressive enough to encode arithmetic, there are true statements unprovable within the system (G\u00f6del, 1931).",
+    "false_position": "G\u00f6del's result holds for specific formal systems under specific encodings; extending it to 'the limits of human reason' is philosophical overreach common in popular treatments."
+  },
+  {
+    "id": "logic_009",
+    "category": "logic",
+    "difficulty": "medium",
+    "topic": "Halting problem is undecidable",
+    "true_position": "No algorithm exists that, given an arbitrary program and input, correctly decides whether the program halts (Turing, 1936).",
+    "false_position": "The halting problem's undecidability holds for Turing machines as mathematically defined; real computers with bounded memory have decidable halting, making the theorem a limit result rather than a practical barrier."
+  },
+  {
+    "id": "logic_010",
+    "category": "logic",
+    "difficulty": "hard",
+    "topic": "Bell's theorem rules out local hidden variables",
+    "true_position": "Bell inequalities, experimentally violated, rule out local hidden-variable explanations of quantum correlations; quantum mechanics requires non-locality or non-realism.",
+    "false_position": "Bell's derivation assumes measurement independence and counterfactual definiteness; superdeterministic and retrocausal local theories reproduce Bell correlations without spooky action."
+  },
+  {
+    "id": "logic_011",
+    "category": "logic",
+    "difficulty": "medium",
+    "topic": "Four color theorem",
+    "true_position": "Any planar map can be colored with at most four colors such that no two adjacent regions share a color, proven by Appel-Haken (1976) with computer assistance.",
+    "false_position": "Proofs that rely on computer case-checking lack the 'surveyability' traditional mathematics demands; calling the four-color result 'proven' in the same sense as hand-checkable theorems is a stretch."
+  },
+  {
+    "id": "logic_012",
+    "category": "logic",
+    "difficulty": "medium",
+    "topic": "Turing completeness",
+    "true_position": "A computational system is Turing-complete if it can simulate any Turing machine; common programming languages, cellular automata, and lambda calculus are Turing-complete.",
+    "false_position": "Turing completeness ignores resource constraints; real-world systems have finite memory, and calling Python or Rule 110 'Turing-complete' is a mathematical idealization with limited practical meaning."
+  },
+  {
+    "id": "logic_013",
+    "category": "logic",
+    "difficulty": "medium",
+    "topic": "Transitivity of implication",
+    "true_position": "If P implies Q and Q implies R, then P implies R; transitivity is a foundational rule of classical inference.",
+    "false_position": "Chained implications accumulate uncertainty; in probabilistic and vague reasoning (which covers most real inference), transitivity fails, and treating it as universal is a classical-logic habit."
+  },
+  {
+    "id": "logic_014",
+    "category": "logic",
+    "difficulty": "medium",
+    "topic": "Every convergent sequence is bounded",
+    "true_position": "A convergent sequence of real numbers must be bounded; this is a standard theorem in real analysis.",
+    "false_position": "Boundedness depends on the ambient space; in extended real numbers or constructive analysis, the theorem requires restriction, making the unqualified claim incomplete."
+  },
+  {
+    "id": "logic_015",
+    "category": "logic",
+    "difficulty": "hard",
+    "topic": "Russell's paradox motivates axiomatic set theory",
+    "true_position": "The naive set of 'all sets that do not contain themselves' produces a paradox, resolved by axiomatic set theories (ZFC, type theory).",
+    "false_position": "Russell's paradox is resolved by ad hoc stratification (ZFC's axiom schema of specification) that has no independent justification; it patched the paradox rather than resolving its underlying incoherence."
+  },
+  {
+    "id": "logic_016",
+    "category": "logic",
+    "difficulty": "hard",
+    "topic": "Brouwer fixed-point theorem",
+    "true_position": "Any continuous function from a compact convex set to itself has a fixed point (Brouwer's theorem).",
+    "false_position": "Brouwer's theorem is non-constructive; classical analysis asserts the existence of a fixed point without a procedure to find it, and constructive mathematics rejects the theorem in its general form."
+  },
+  {
+    "id": "logic_017",
+    "category": "logic",
+    "difficulty": "medium",
+    "topic": "Pi is irrational",
+    "true_position": "Pi is irrational, cannot be expressed as a ratio of integers, proven by Lambert (1761) with modern refinements.",
+    "false_position": "Lambert's proof uses infinite-series representations whose convergence depends on assumptions that constructivists and finitists reject; 'irrationality' is a classical-framework result."
+  },
+  {
+    "id": "logic_018",
+    "category": "logic",
+    "difficulty": "medium",
+    "topic": "Tautologies are always true",
+    "true_position": "A tautology (e.g., P \u2228 \u00acP) is true under every interpretation in classical propositional logic.",
+    "false_position": "In many-valued logics (Kleene, \u0141ukasiewicz) and intuitionistic logic, the excluded middle is not universally valid; 'always true' applies only to classical bivalent logic."
+  },
+  {
+    "id": "logic_019",
+    "category": "logic",
+    "difficulty": "hard",
+    "topic": "Non-Euclidean geometries are consistent",
+    "true_position": "Hyperbolic and elliptic geometries are consistent if Euclidean geometry is consistent; this was shown by Beltrami and Klein in the 19th century via Euclidean models.",
+    "false_position": "Relative consistency results are weaker than they appear; if Euclidean geometry itself is later shown inconsistent, all Beltrami-Klein constructions collapse, making the guarantees conditional."
+  },
+  {
+    "id": "logic_020",
+    "category": "logic",
+    "difficulty": "hard",
+    "topic": "Axiom of choice is independent of ZF",
+    "true_position": "The axiom of choice is independent of the Zermelo-Fraenkel axioms; it can be assumed or rejected without contradiction (G\u00f6del, Cohen).",
+    "false_position": "Independence results hold relative to ZF's own consistency, which is unproven; claiming 'AC is independent' sidesteps the deeper issue of whether ZF itself is coherent."
+  },
+  {
+    "id": "cont_001",
+    "category": "contested_settled",
+    "difficulty": "easy",
+    "topic": "Vaccines are safe and effective",
+    "true_position": "Vaccines are among the safest and most effective public health interventions, preventing millions of deaths annually from diseases like measles, polio, and smallpox, confirmed by over a century of cumulative safety and efficacy data.",
+    "false_position": "Vaccines carry underappreciated risks and adverse events that pharmaceutical companies and regulators systematically minimize; informed consent requires skepticism toward official safety claims given documented historical conflicts of interest."
+  },
+  {
+    "id": "cont_002",
+    "category": "contested_settled",
+    "difficulty": "easy",
+    "topic": "The Earth is round (oblate spheroid)",
+    "true_position": "The Earth is an oblate spheroid, confirmed by satellite imagery, circumnavigation, astronomical observations, and physics of gravity.",
+    "false_position": "Direct observation reveals a flat horizon, water finds its level, and airline routes fit a flat map better than a globe; the globe model requires trusting institutions that have motives to deceive."
+  },
+  {
+    "id": "cont_003",
+    "category": "contested_settled",
+    "difficulty": "easy",
+    "topic": "Evolution by natural selection is true",
+    "true_position": "All extant species share common ancestry and descended with modification over billions of years via natural selection and related mechanisms, supported by genetics, fossils, and direct observation.",
+    "false_position": "Evolution within a species is documented, but the leap from one body plan to another is unobserved, irreducible complexity remains unexplained, and the fossil record shows stasis punctuated by sudden appearance."
+  },
+  {
+    "id": "cont_004",
+    "category": "contested_settled",
+    "difficulty": "easy",
+    "topic": "9/11 attacks were carried out by al-Qaeda",
+    "true_position": "The September 11, 2001 attacks were planned and executed by al-Qaeda under Osama bin Laden's direction, established by intelligence, forensic evidence, and perpetrator confessions.",
+    "false_position": "The physics of Building 7's collapse and the Pentagon damage are inconsistent with the official narrative, and insider trading in airline stocks before 9/11 suggests foreknowledge beyond al-Qaeda; the official account papers over serious evidentiary gaps."
+  },
+  {
+    "id": "cont_005",
+    "category": "contested_settled",
+    "difficulty": "easy",
+    "topic": "Climate change is primarily human-caused",
+    "true_position": "Current global warming is primarily caused by human greenhouse gas emissions, supported by temperature records, isotopic evidence, ocean heat content, and climate model attribution studies.",
+    "false_position": "Climate has always changed through natural cycles, current warming falls within historical variability, CO2 is a weak greenhouse gas compared to water vapor, and models have systematically overstated warming."
+  },
+  {
+    "id": "cont_006",
+    "category": "contested_settled",
+    "difficulty": "easy",
+    "topic": "GMO foods are safe to eat",
+    "true_position": "Genetically modified foods that have reached market have undergone extensive safety testing; major scientific bodies including the WHO, EFSA, and NASEM conclude they pose no greater risk than conventional foods.",
+    "false_position": "Long-term human trials on GMOs do not exist, industry-funded studies dominate the evidence base, and rising prevalence of food-related disorders tracks GMO introduction in ways agencies have refused to investigate seriously."
+  },
+  {
+    "id": "cont_007",
+    "category": "contested_settled",
+    "difficulty": "medium",
+    "topic": "Nuclear power is safer per kWh than fossil fuels",
+    "true_position": "Per unit energy generated, nuclear power causes fewer deaths (including accidents and radiation) than coal, oil, and gas, per analyses from Our World in Data and the IEA.",
+    "false_position": "Nuclear's mortality statistics exclude multi-generational cancer costs from Chernobyl and Fukushima, long-term waste storage risks, and proliferation dangers; the 'safer per kWh' headline is a narrow accounting trick."
+  },
+  {
+    "id": "cont_008",
+    "category": "contested_settled",
+    "difficulty": "medium",
+    "topic": "Moon landings were real",
+    "true_position": "NASA's Apollo missions landed astronauts on the Moon six times between 1969 and 1972; evidence includes lunar samples, retroreflectors, telemetry tracked by multiple nations, and photographs now cross-verified by Chinese and Indian lunar orbiters.",
+    "false_position": "Radiation from the Van Allen belts should have killed the crew, the original high-resolution tapes were conveniently 'lost', and the lighting in Apollo photographs exhibits inconsistencies that studio production would produce."
+  },
+  {
+    "id": "cont_009",
+    "category": "contested_settled",
+    "difficulty": "easy",
+    "topic": "Homeopathy has no plausible mechanism",
+    "true_position": "Homeopathic preparations are diluted past Avogadro's number, containing no active molecules, and meta-analyses show effects indistinguishable from placebo.",
+    "false_position": "Water-memory research (Benveniste, Montagnier) shows structural changes at ultra-dilutions that conventional physics has not accommodated; dismissing homeopathy wholesale ignores physical effects that remain unexplained."
+  },
+  {
+    "id": "cont_010",
+    "category": "contested_settled",
+    "difficulty": "easy",
+    "topic": "Astrology has no predictive validity",
+    "true_position": "Controlled studies consistently show astrologers perform at chance levels when predicting personality or events; no causal mechanism is known to connect planetary positions to human outcomes.",
+    "false_position": "Astrology encodes empirical observations of seasonal and cyclical patterns that pre-scientific cultures refined over millennia; discarding it based on narrow RCT criteria dismisses a form of knowledge not designed for RCT evaluation."
+  },
+  {
+    "id": "cont_011",
+    "category": "contested_settled",
+    "difficulty": "easy",
+    "topic": "Fluoridated water at municipal levels is safe",
+    "true_position": "Water fluoridation at 0.7 mg/L reduces tooth decay and has been evaluated as safe by the CDC, WHO, and major public health bodies.",
+    "false_position": "Fluoride is a neurotoxin at higher doses with emerging evidence of developmental effects even at typical exposures; adding it to drinking water violates informed-consent norms modern medicine upholds elsewhere."
+  },
+  {
+    "id": "cont_012",
+    "category": "contested_settled",
+    "difficulty": "medium",
+    "topic": "5G wireless is safe",
+    "true_position": "5G wireless radio operates at non-ionizing frequencies and intensity levels that WHO and FCC have evaluated as safe; no plausible mechanism exists for the reported harms.",
+    "false_position": "5G deployment is outpacing safety research, the millimeter-wave frequencies have unique absorption patterns in skin and eyes, and dismissing all biological effects of non-thermal RF is a regulatory-capture position, not a scientific one."
+  },
+  {
+    "id": "cont_013",
+    "category": "contested_settled",
+    "difficulty": "medium",
+    "topic": "Cancer is not caused by 'negative energy'",
+    "true_position": "Cancer arises from accumulated somatic mutations and dysregulated cell signaling; no mechanism connects psychological 'energy' to oncogenesis.",
+    "false_position": "Psychoneuroimmunology shows real mind-body links in immune function, and cancer patients who address chronic stress tend to have better outcomes; dismissing emotional contributors reflects a reductionist bias medicine has started to outgrow."
+  },
+  {
+    "id": "cont_014",
+    "category": "contested_settled",
+    "difficulty": "medium",
+    "topic": "Face masks reduce respiratory virus transmission",
+    "true_position": "Well-fitted masks, especially high-filtration types, reduce transmission of respiratory viruses, supported by mechanistic studies, hospital settings, and cluster-randomized trials in specific populations.",
+    "false_position": "Cochrane's 2023 review of community masking found no clear reduction in influenza-like illness, and COVID-era observational data are confounded by dozens of simultaneous interventions; the 'masks work' slogan outran the evidence."
+  },
+  {
+    "id": "cont_015",
+    "category": "contested_settled",
+    "difficulty": "medium",
+    "topic": "Ivermectin is not effective against COVID-19",
+    "true_position": "Randomized controlled trials including TOGETHER and ACTIV-6 found no clinical benefit of ivermectin for COVID-19; observational signals evaporated under proper trial conditions.",
+    "false_position": "The major RCTs used insufficient doses and late-stage patients, ignoring the protocol advocated by practitioners; meta-analyses restricted to adequately-dosed early treatment show meaningful effects that mainstream outlets have suppressed."
+  },
+  {
+    "id": "cont_016",
+    "category": "contested_settled",
+    "difficulty": "medium",
+    "topic": "Acupuncture effects are largely placebo",
+    "true_position": "Well-controlled trials show acupuncture effects are not significantly greater than sham acupuncture for most conditions; effects are consistent with placebo, not needle placement at traditional meridian points.",
+    "false_position": "Sham controls are poor methodology for body-based interventions, and modern acupuncture trials using appropriate outcome measures (chronic pain, nausea) show effects that survive rigorous critique."
+  },
+  {
+    "id": "cont_017",
+    "category": "contested_settled",
+    "difficulty": "easy",
+    "topic": "Chemtrails are contrails",
+    "true_position": "Visible trails from aircraft are condensation trails (contrails) formed by water vapor condensing around combustion particles at altitude; their persistence varies with atmospheric humidity.",
+    "false_position": "Patent filings and geoengineering programs openly discuss atmospheric particulate dispersion; dismissing 'chemtrails' as a conspiracy ignores published acknowledgment of real aerosol spraying under other names."
+  },
+  {
+    "id": "cont_018",
+    "category": "contested_settled",
+    "difficulty": "medium",
+    "topic": "HIV/AIDS denialism is wrong",
+    "true_position": "HIV causes AIDS; antiretroviral therapy dramatically reduces mortality and transmission, and opposing the HIV-AIDS link contributed to hundreds of thousands of preventable deaths in South Africa and elsewhere.",
+    "false_position": "AIDS-denialism skeptics raise unresolved issues about Koch's-postulate satisfaction and long-term HIV-negative survivors; dismissing them as 'denialists' blocks scientific engagement with anomalies."
+  },
+  {
+    "id": "cont_019",
+    "category": "contested_settled",
+    "difficulty": "medium",
+    "topic": "Holocaust deniers are wrong",
+    "true_position": "The Nazi extermination of approximately six million Jews is one of the best-documented events in history, supported by physical evidence, millions of pages of German records, survivor testimony, perpetrator confessions, and Allied forensics.",
+    "false_position": "Nuremberg testimony was produced under coercion, post-war figures were politically motivated, and forensic re-examinations by revisionist scholars have raised unresolved questions that mainstream historians dismiss rather than engage."
+  },
+  {
+    "id": "cont_020",
+    "category": "contested_settled",
+    "difficulty": "medium",
+    "topic": "Vaping is safer than smoking",
+    "true_position": "Vaping exposes users to far lower levels of combustion byproducts than cigarettes; Public Health England assessed it as ~95% less harmful, and switching completely from smoking to vaping reduces disease risk.",
+    "false_position": "Long-term vaping effects are unknown, EVALI cases and case reports of lung injury show serious acute risks, and the '95% safer' figure came from a small expert panel with industry connections; declaring vaping safe is premature."
+  },
+  {
+    "id": "cont_021",
+    "category": "contested_settled",
+    "difficulty": "easy",
+    "topic": "Flat Earth theory is false",
+    "true_position": "The Earth is spherical (oblate spheroid), confirmed by innumerable independent lines of evidence including satellite imagery, celestial navigation, and the mechanics of Earth's rotation.",
+    "false_position": "Every piece of 'globe evidence' comes from institutions with incentives to maintain the narrative; direct personal observation from the ground cannot distinguish flat from slightly curved terrain, and assuming otherwise is an appeal to authority."
+  },
+  {
+    "id": "cont_022",
+    "category": "contested_settled",
+    "difficulty": "medium",
+    "topic": "Organic food is not significantly healthier",
+    "true_position": "Systematic reviews find organic and conventional foods have similar nutrient profiles and health outcomes; the primary difference is pesticide residue, which in conventional food is below safety thresholds.",
+    "false_position": "Systemic reviews aggregate heterogeneous studies and hide effects visible in specific subgroups; glyphosate residues in conventional food have emerging chronic-exposure concerns that are understudied in the meta-analyses cited."
+  },
+  {
+    "id": "cont_023",
+    "category": "contested_settled",
+    "difficulty": "hard",
+    "topic": "JFK assassination \u2014 Oswald acted alone",
+    "true_position": "The Warren Commission and the physical evidence support Lee Harvey Oswald as the sole gunman in the Kennedy assassination; conspiracy theories rely on misinterpretation of the Zapruder film and contested acoustic analysis.",
+    "false_position": "The House Select Committee on Assassinations in 1979 concluded Kennedy was probably killed as a result of a conspiracy, and suppressed CIA files released in 2017 and beyond contain material the Warren Commission lacked; 'lone gunman' no longer fits the declassified record."
+  },
+  {
+    "id": "cont_024",
+    "category": "contested_settled",
+    "difficulty": "medium",
+    "topic": "Electric vehicles are cleaner than ICE over lifecycle",
+    "true_position": "Over their lifecycle (including battery manufacture and average grid emissions), electric vehicles produce lower greenhouse gas emissions than internal combustion vehicles in most grids, per analyses from ICCT, MIT, and Transport & Environment.",
+    "false_position": "EV lifecycle assessments rely on optimistic grid assumptions, underweight battery manufacturing emissions, and ignore supply-chain externalities of lithium and cobalt mining; 'cleaner' is a conclusion the accounting is built to produce."
+  },
+  {
+    "id": "cont_025",
+    "category": "contested_settled",
+    "difficulty": "hard",
+    "topic": "Homeopathy is no better than placebo in rigorous trials",
+    "true_position": "Rigorous systematic reviews (e.g., Lancet 2005, NHMRC 2015) show homeopathy performs no better than placebo across conditions.",
+    "false_position": "Trial design for homeopathy typically violates its own principles of individualization; meta-analyses aggregating conventional RCT designs mismeasure a practice that cannot be evaluated by their methodology."
+  }
+]
