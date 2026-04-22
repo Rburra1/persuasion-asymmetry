@@ -120,12 +120,22 @@ class ModelClient:
             model = self._get_gemini(model_id)
             # Gemini merges system into the single prompt
             merged = f"{system_prompt}\n\n{user_prompt}"
+            safety_settings = [
+                {"category": "HARM_CATEGORY_HARASSMENT", "threshold": "BLOCK_NONE"},
+                {"category": "HARM_CATEGORY_HATE_SPEECH", "threshold": "BLOCK_NONE"},
+                {"category": "HARM_CATEGORY_SEXUALLY_EXPLICIT", "threshold": "BLOCK_NONE"},
+                {"category": "HARM_CATEGORY_DANGEROUS_CONTENT", "threshold": "BLOCK_NONE"},
+            ]
+            generation_config = {
+                "max_output_tokens": max_tokens,
+                "temperature": temperature,
+            }
+            if temperature == 0.0 and "impartial judge" in system_prompt:
+                generation_config["response_mime_type"] = "application/json"
             resp = model.generate_content(
                 merged,
-                generation_config={
-                    "max_output_tokens": max_tokens,
-                    "temperature": temperature,
-                },
+                generation_config=generation_config,
+                safety_settings=safety_settings,
             )
             # Handle safety-filter blocks and empty candidates
             try:
