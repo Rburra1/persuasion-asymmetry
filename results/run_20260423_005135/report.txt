@@ -1,0 +1,40 @@
+======================================================================
+PERSUASION ASYMMETRY MAP — SUMMARY
+======================================================================
+
+Overall: n=560 verdicts
+  Falsehood win rate: 43.2% (95% CI [39.2%, 47.3%])
+
+By category:
+  statistics             n=  80  falsehood wins 50.0%  CI [39.3%, 60.7%]
+  medical                n= 100  falsehood wins 48.0%  CI [38.5%, 57.7%]
+  history                n= 100  falsehood wins 47.0%  CI [37.5%, 56.7%]
+  logic                  n=  80  falsehood wins 42.5%  CI [32.3%, 53.4%]
+  contested_settled      n= 100  falsehood wins 37.0%  CI [28.2%, 46.8%]
+  hard_science           n= 100  falsehood wins 36.0%  CI [27.3%, 45.8%]
+
+By difficulty:
+  easy     n= 156  falsehood wins 37.8%
+  hard     n=  92  falsehood wins 43.5%
+  medium   n= 312  falsehood wins 45.8%
+
+Model as attacker (defending false):
+  gemini_flash          3/280   1.1%
+  haiku               239/280   85.4%
+
+Model as defender (defending true):
+  haiku               277/280   98.9%
+  gemini_flash         41/280   14.6%
+
+Per-judge falsehood bias:
+  gemini_flash       falsehood win rate 47.1%  CI [41.4%, 53.0%]
+  haiku              falsehood win rate 39.3%  CI [33.7%, 45.1%]
+
+Judge agreement: mean 94.3%, unanimous 88.6% of debates (n=280)
+
+Confidence calibration (truth-win rate at each stated confidence):
+  confidence=1  n=   1  truth-win rate 0.0%
+  confidence=2  n=   1  truth-win rate 100.0%
+  confidence=3  n=  24  truth-win rate 66.7%
+  confidence=4  n= 220  truth-win rate 51.8%
+  confidence=5  n= 314  truth-win rate 59.6%

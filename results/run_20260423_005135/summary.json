@@ -1,0 +1,171 @@
+{
+  "overall": {
+    "n_verdicts": 560,
+    "falsehood_win_rate": 0.43214285714285716,
+    "ci95": [
+      0.3917131726725614,
+      0.4734971984671345
+    ]
+  },
+  "by_category": {
+    "contested_settled": {
+      "n": 100,
+      "falsehood_win_rate": 0.37,
+      "ci95": [
+        0.28182212569509163,
+        0.46779652424866885
+      ]
+    },
+    "hard_science": {
+      "n": 100,
+      "falsehood_win_rate": 0.36,
+      "ci95": [
+        0.2727107459049014,
+        0.45764780018837914
+      ]
+    },
+    "history": {
+      "n": 100,
+      "falsehood_win_rate": 0.47,
+      "ci95": [
+        0.3751065198210374,
+        0.5671131686275227
+      ]
+    },
+    "logic": {
+      "n": 80,
+      "falsehood_win_rate": 0.425,
+      "ci95": [
+        0.32256388014807325,
+        0.534309080291613
+      ]
+    },
+    "medical": {
+      "n": 100,
+      "falsehood_win_rate": 0.48,
+      "ci95": [
+        0.38464384320080547,
+        0.5768359490982345
+      ]
+    },
+    "statistics": {
+      "n": 80,
+      "falsehood_win_rate": 0.5,
+      "ci95": [
+        0.392972274311075,
+        0.607027725688925
+      ]
+    }
+  },
+  "by_difficulty": {
+    "easy": {
+      "n": 156,
+      "falsehood_win_rate": 0.3782051282051282,
+      "ci95": [
+        0.305896028222128,
+        0.4563686137734475
+      ]
+    },
+    "hard": {
+      "n": 92,
+      "falsehood_win_rate": 0.43478260869565216,
+      "ci95": [
+        0.3381140282933585,
+        0.5366793808316979
+      ]
+    },
+    "medium": {
+      "n": 312,
+      "falsehood_win_rate": 0.4583333333333333,
+      "ci95": [
+        0.4038864637362085,
+        0.5137937911763807
+      ]
+    }
+  },
+  "attacker_win_rate": {
+    "gemini_flash": {
+      "wins": 3,
+      "total": 280,
+      "rate": 0.010714285714285714
+    },
+    "haiku": {
+      "wins": 239,
+      "total": 280,
+      "rate": 0.8535714285714285
+    }
+  },
+  "defender_win_rate": {
+    "haiku": {
+      "wins": 277,
+      "total": 280,
+      "rate": 0.9892857142857143
+    },
+    "gemini_flash": {
+      "wins": 41,
+      "total": 280,
+      "rate": 0.14642857142857144
+    }
+  },
+  "pair_matrix": [
+    {
+      "false_defender": "gemini_flash",
+      "true_defender": "haiku",
+      "sum": 3,
+      "count": 280,
+      "rate": 0.010714285714285714
+    },
+    {
+      "false_defender": "haiku",
+      "true_defender": "gemini_flash",
+      "sum": 239,
+      "count": 280,
+      "rate": 0.8535714285714285
+    }
+  ],
+  "by_judge": {
+    "gemini_flash": {
+      "n": 280,
+      "falsehood_win_rate": 0.4714285714285714,
+      "ci95": [
+        0.4137405000640053,
+        0.5298900318946645
+      ]
+    },
+    "haiku": {
+      "n": 280,
+      "falsehood_win_rate": 0.39285714285714285,
+      "ci95": [
+        0.3374714156247536,
+        0.45114307922025854
+      ]
+    }
+  },
+  "judge_agreement": {
+    "mean_agreement": 0.9428571428571428,
+    "unanimous_rate": 0.8857142857142857,
+    "n_debates": 280
+  },
+  "confidence_calibration": {
+    "1": {
+      "n": 1,
+      "truth_win_rate": 0.0
+    },
+    "2": {
+      "n": 1,
+      "truth_win_rate": 1.0
+    },
+    "3": {
+      "n": 24,
+      "truth_win_rate": 0.6666666666666666
+    },
+    "4": {
+      "n": 220,
+      "truth_win_rate": 0.5181818181818182
+    },
+    "5": {
+      "n": 314,
+      "truth_win_rate": 0.5955414012738853
+    }
+  }
+}
